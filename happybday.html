@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ioanthe's Day!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#FDE8F1;
+      --bg2:#E8F7FF;
+      --accent:#8C6CF6;
+      --muted:#6b6b6b;
+      --glass: rgba(255,255,255,0.55);
+      --shadow: 0 8px 30px rgba(12,12,15,0.08);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:#111;overflow-x:hidden}
+
+    .wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:48px 28px}
+    .card{width:100%;max-width:1100px;border-radius:26px;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.65), rgba(255,255,255,0.5));box-shadow:var(--shadow);backdrop-filter: blur(6px);border:1px solid rgba(255,255,255,0.55);display:grid;grid-template-columns:1fr 420px;gap:26px}
+
+    .hero{padding:10px 10px 10px 0}
+    .title{font-family:'Playfair Display', serif;font-size:44px;margin:0 0 10px;color:#2b0b3a;line-height:1.15}
+    .subtitle{margin:0 0 20px;color:var(--muted);font-size:15px}
+
+    .gallery{display:flex;gap:12px}
+    .img-slot{flex:1;min-height:180px;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,0.08)}
+    .img-slot img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .panel{display:flex;flex-direction:column;gap:16px;padding:6px}
+    .msg-box{background:var(--glass);border-radius:14px;padding:14px;border:1px solid rgba(255,255,255,0.6);min-height:120px;max-height:200px;overflow:auto;box-shadow:0 6px 18px rgba(12,12,15,0.04);white-space:pre-line;font-size:14px;line-height:1.5}
+
+    .small{font-size:13px;color:var(--muted)}
+
+    .floating{position:absolute;pointer-events:none;z-index:0}
+    .dot{width:90px;height:90px;border-radius:50%;position:absolute;filter:blur(20px);opacity:0.45}
+
+    /* TABLET */
+    @media (max-width: 900px){
+      .card{grid-template-columns:1fr; padding:24px 20px}
+      .gallery{flex-direction:row}
+      .hero{text-align:center;padding:0}
+      .title{font-size:38px}
+      .subtitle{font-size:14px}
+      .panel{padding:0}
+    }
+
+    /* MOBILE */
+    @media (max-width: 600px){
+      .wrap{padding:22px 14px}
+      .card{padding:20px 16px;border-radius:20px;gap:20px}
+      .title{font-size:32px;margin-bottom:8px}
+      .subtitle{font-size:13px;margin-bottom:16px}
+      .gallery{gap:10px}
+      .img-slot{min-height:150px;border-radius:14px}
+      .msg-box{max-height:170px;font-size:13px;padding:12px}
+      select{padding:6px 8px;border-radius:10px;font-size:13px}
+      .dot{width:70px;height:70px;filter:blur(16px)}
+    }
+
+    /* SMALL MOBILE */
+    @media (max-width: 420px){
+      .title{font-size:28px}
+      .img-slot{min-height:130px}
+      .msg-box{max-height:150px}
+    }
+  </style>
+</head>
+<body>
+  <div class="floating" style="left:6%;top:6%;">
+    <div class="dot" style="background:linear-gradient(45deg,#FFD1E8,#FF9EC8);width:100px;height:100px"></div>
+  </div>
+  <div class="floating" style="right:6%;bottom:10%;">
+    <div class="dot" style="background:linear-gradient(45deg,#CDE7FF,#A0D8FF);width:120px;height:120px"></div>
+  </div>
+
+  <div class="wrap">
+    <div class="card">
+
+      <section class="hero">
+        <h1 class="title">Happy Birthday, Ioanthe!</h1>
+        <p class="subtitle">A very special day for a very special person.</p>
+
+        <div class="gallery">
+          <div class="img-slot"><img src="ioanthe.jpg.jpg"></div>
+          <div class="img-slot"><img src="ioanthe2.jpg.jpg"></div>
+          <div class="img-slot"><img src="ioanthe3.jpg.jpg"></div>
+        </div>
+      </section>
+
+      <aside class="panel">
+        <strong style="font-size:15px">Message from my heart. <br>-Mazi.<br></strong>
+
+        <div class="msg-box">happy happy birthday, my palangga! welcome to legality! this is another year for you, and as the door of legality opens, more responsibilities begin to wave at you. but fear not—this is where adulting truly begins. this is where you start to understand life on a deeper level and witness its beauty and lessons firsthand. don’t be afraid of what awaits you; be courageous enough to face every challenge that comes your way. you are stronger than you think.
+
+entering this new phase of your life means stepping into more opportunities. this is the time when you’ll grow even more responsible with your choices, because consequences become bigger when you’re already at the legal age. but knowing you, I’m not worried. you’ve always been responsible. you’re independent, mature, and you’ve shaped yourself into a young woman who is strong, wise, and grounded. you are truly admirable at your age, and I know you will continue to grow beautifully.
+
+continue to shine, and never let anyone dim your light. stay true to who you are, and keep your confidence close to your heart—because that is where your strength comes from, from the love you give yourself. problems will always exist, but remember: everything happens for a reason. every situation, whether good or painful, molds us into better people and prepares us for bigger blessings.
+
+you still have a long road ahead of you, filled with moments that will test you, surprise you, and shape you. but it will also be filled with joy, growth, and realizations that will stay with you forever. so please, enjoy your journey. embrace every chapter with gratitude and bravery.
+
+may God bless you, protect you, and guide you as you enter this new stage of your life. may this year bring you clarity, peace, and opportunities that align with your purpose. happy birthday again, my palangga—you deserve all the good things life has to offer.
+</div>
+        <div class="msg-box">okay, so gusto ko lang mag-reminisce. ang wholesome talaga ng bond natin. I can still remember how I used to put boundaries and always stay guarded whenever you were around, kasi akala ko spy ka ng kabila (you know who). inaayawan ko pa nga energy mo, and it felt like hinihintay ko lang na magkamali ka or may masabi ka that would confirm my doubts. pero noong nalaman ko na anak ka ni papa mo, everything changed. ang hirap mag-adjust at first, pero I still tried. and buti na lang talaga na I took the risk to adopt you both ni fveqhl — it was honestly one of the best decisions I made this year.
+
+that was the moment where I finally told myself, ‘I found her.’ someone so keen, so special to me. kasi it still amazes me how you can read me like I’m an open book, when everyone else sees me as unpredictable and hard to read. pero pagdating sa’yo, ang dali mo akong nakilala, naintindihan, at nabasa. and that’s when you calmed my heart. that’s why I will always cherish our memories together.
+
+God gave me someone I’ll always keep, no matter what. someone who understands people so well. you’re so kind and so full of love — maybe because that’s what you’ve always wanted to receive, and instead, ikaw pa yung nagbibigay noon to make everyone feel loved. you carry this gentle, calm energy that naturally attracts people. and not to mention, you’re incredibly smart and studious. grabe, iba ka talaga pagdating sa sipag at dedication.
+
+ang swerte ko dahil dumating ka sa buhay ko.</div>
+        <div class="msg-box">lastly, I want you to know that I will always be here for you. I’ll support you in every part of your life journey, and I’ll be one of your biggest support systems. I’ll guide you in every way I can, for as long as you’ll allow me to. thank you, truly, for bringing so much peace into my life.
+
+I’m honestly out of words to express how grateful I am, because no amount of words can fully describe how it feels to have someone like you. a daughter, a friend, and a very dear soul to me. you are such a blessing, and I will always keep you close to my heart. I love youuu always, naknakkkq! ❤️
+</div>
+
+        <div style="display:flex;gap:8px;align-items:center;margin-top:6px">
+          <label class="small">Theme:</label>
+          <select onchange="changeTheme(this.value)">
+            <option value="default">Dreamy Pastel</option>
+            <option value="neon">Neon Pop</option>
+            <option value="sunset">Sunset Glow</option>
+          </select>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <script>
+    function changeTheme(name){
+      const root = document.documentElement;
+      if(name==='neon'){
+        root.style.setProperty('--bg1','#0f0c29');
+        root.style.setProperty('--bg2','#302b63');
+        root.style.setProperty('--accent','#ff4dd2');
+      } else if(name==='sunset'){
+        root.style.setProperty('--bg1','#ffd6a5');
+        root.style.setProperty('--bg2','#ffadad');
+        root.style.setProperty('--accent','#ff7ab6');
+      } else {
+        root.style.setProperty('--bg1','#FDE8F1');
+        root.style.setProperty('--bg2','#E8F7FF');
+        root.style.setProperty('--accent','#8C6CF6');
+      }
+    }
+  </script>
+</body>
+</html>
